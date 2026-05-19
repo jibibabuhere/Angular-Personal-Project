@@ -1,0 +1,172 @@
+
+<!-- <section class="contact-section">
+
+  
+<div class="butterfly butterfly-1"></div>
+<div class="butterfly butterfly-2"></div>
+<div class="butterfly butterfly-3"></div>
+<div class="butterfly butterfly-4"></div>
+<div class="butterfly butterfly-5"></div>
+<div class="butterfly butterfly-6"></div>
+<div class="butterfly butterfly-7"></div>
+<div class="butterfly butterfly-8"></div>
+<div class="butterfly butterfly-9"></div>
+<div class="butterfly butterfly-10"></div>
+
+
+  <div class="contact-container">
+
+
+    <div class="contact-image">
+      <img src="/assets/gallery/author-photo.jpg" alt="Jibi Babu" />
+    </div>
+
+    <div class="contact-content">
+      <h2>Hi, I’m Jibi — <span>a solo traveler, software developer, and illustrator with a poetic soul.</span></h2>
+
+      <p>
+        I love creating things that blend <strong>technology, art, and emotion</strong>. 
+        Whether it’s building interactive websites, illustrating dreamy landscapes, or writing 
+        verses inspired by my journeys, I pour my heart into every creation. 
+        My work often reflects the <em>stories I’ve lived and the places I’ve wandered</em>.
+      </p>
+
+      <p>
+        My travels have taken me from the calm waters of Dal Lake to the vast terrains of Ladakh, 
+        where I’ve gathered moments, colors, and inspirations that now live in my art and code.
+      </p>
+
+      <p class="contact-email">
+<a href="mailto:alfiejibi@gmail.com" target="_blank" rel="noopener">
+          <i class="fas fa-envelope email-icon"></i> alfiejibi@gmail.com
+        </a>
+      
+      </p>
+
+      <div class="social-links">
+   <a href="https://www.instagram.com/_ji_bi___?igsh=MThtdG5wODM3YjRoeg==" target="_blank" rel="noopener" class="instagram">
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+ <a href="https://www.threads.com/@_ji_bi___" target="_blank" rel="noopener" class="threads">
+          <i class="fab fa-facebook-messenger"></i> Threads
+        </a>
+ <a href="https://www.youtube.com/@Codes-nd-Chords_with-Jibi" target="_blank" rel="noopener" class="youtube">
+          <i class="fab fa-youtube"></i> YouTube
+        </a>
+
+</div>
+
+
+    </div>
+
+  </div>
+</section> -->
+
+
+
+
+
+
+
+<section class="contact-section">
+
+  
+<div class="butterfly butterfly-1"></div>
+<div class="butterfly butterfly-2"></div>
+<div class="butterfly butterfly-3"></div>
+<div class="butterfly butterfly-4"></div>
+<div class="butterfly butterfly-5"></div>
+<div class="butterfly butterfly-6"></div>
+<div class="butterfly butterfly-7"></div>
+<div class="butterfly butterfly-8"></div>
+<div class="butterfly butterfly-9"></div>
+<div class="butterfly butterfly-10"></div>
+
+
+  <!-- <div class="contact-container"> -->
+<div class="contact-container" *ngIf="contactData">
+
+    <div class="contact-image">
+      <!-- <img src="/assets/gallery/author-photo.jpg" alt="Jibi Babu" /> -->
+         <img [src]="contactData.photo" [alt]="contactData.name" />
+    </div>
+
+    <div class="contact-content">
+      <!-- <h2>Hi, I’m Jibi — <span>a solo traveler, software developer, and illustrator with a poetic soul.</span></h2> -->
+ <!-- <h2>{{ contactData.bio }}</h2> -->
+  <h2 [innerHTML]="contactData.bio"></h2>
+
+
+      <!-- <p>
+        I love creating things that blend <strong>technology, art, and emotion</strong>. 
+        Whether it’s building interactive websites, illustrating dreamy landscapes, or writing 
+        verses inspired by my journeys, I pour my heart into every creation. 
+        My work often reflects the <em>stories I’ve lived and the places I’ve wandered</em>.
+      </p> -->
+
+ <!-- <p>{{ contactData.description1 }}</p> -->
+  <p [innerHTML]="contactData.description1"></p>
+
+
+
+      <!-- <p>
+        My travels have taken me from the calm waters of Dal Lake to the vast terrains of Ladakh, 
+        where I’ve gathered moments, colors, and inspirations that now live in my art and code.
+      </p> -->
+   <!-- <p>{{ contactData.description2 }}</p> -->
+    <p [innerHTML]="contactData.description2"></p>
+
+
+
+      <!-- <p class="contact-email">
+<a href="mailto:alfiejibi@gmail.com" target="_blank" rel="noopener">
+          <i class="fas fa-envelope email-icon"></i> alfiejibi@gmail.com
+        </a>
+      
+      </p> -->
+
+        <p class="contact-email">
+        <a [href]="'mailto:' + contactData.email" target="_blank" rel="noopener">
+          <i class="fas fa-envelope email-icon"></i> {{ contactData.email }}
+        </a>
+      </p>
+
+
+
+
+
+
+      <div class="social-links">
+   <!-- <a href="https://www.instagram.com/_ji_bi___?igsh=MThtdG5wODM3YjRoeg==" target="_blank" rel="noopener" class="instagram">
+          <i class="fab fa-instagram"></i> Instagram
+        </a> -->
+
+            <a [href]="contactData.social.instagram" target="_blank" rel="noopener" class="instagram">
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+
+
+
+
+ <!-- <a href="https://www.threads.com/@_ji_bi___" target="_blank" rel="noopener" class="threads">
+          <i class="fab fa-facebook-messenger"></i> Threads
+        </a> -->
+         <a [href]="contactData.social.threads" target="_blank" rel="noopener" class="threads">
+          <i class="fab fa-facebook-messenger"></i> Threads
+        </a>
+
+
+ <!-- <a href="https://www.youtube.com/@Codes-nd-Chords_with-Jibi" target="_blank" rel="noopener" class="youtube">
+          <i class="fab fa-youtube"></i> YouTube
+        </a> -->
+          <a [href]="contactData.social.youtube" target="_blank" rel="noopener" class="youtube">
+          <i class="fab fa-youtube"></i> YouTube
+        </a>
+
+</div>
+
+
+    </div>
+
+  </div>
+</section>

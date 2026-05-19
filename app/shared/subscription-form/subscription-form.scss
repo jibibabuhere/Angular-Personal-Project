@@ -1,0 +1,161 @@
+.subscription-form {
+  max-width: 700px;
+  margin: 4rem auto;
+  background: linear-gradient(145deg, #fffdf9, #fefaf4);
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+  position: relative;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+
+  /* Subtle background texture */
+  background-image: url('/assets/paper-texture.png'); // ← add your texture image here
+  background-size: cover;
+  background-blend-mode: lighten;
+
+  /* Decorative floating icons */
+  &::before,
+  &::after {
+    content: "✿";
+    position: absolute;
+    font-size: 2.8rem;
+    opacity: 0.15;
+    z-index: 0;
+  }
+
+  &::before {
+    top: -15px;
+    left: 25px;
+    color: #f4a261;
+  }
+
+  &::after {
+    bottom: -25px;
+    right: 35px;
+    color: #e76f51;
+  }
+
+  h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.4rem;
+    color: #e76f51;
+    margin-bottom: 0.6rem;
+    position: relative;
+    z-index: 1;
+
+    &::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: #f4a261;
+      margin: 0.8rem auto 0 auto;
+      border-radius: 2px;
+    }
+  }
+
+  p {
+    font-size: 1.05rem;
+    color: #444;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    z-index: 1;
+    position: relative;
+  }
+
+//  textarea {
+//   width: 100%;
+//   min-height: 200px;
+//   border: 2px dashed #f4a261;
+//   border-radius: 12px;
+//   padding: 1.2rem;
+//   font-size: 1rem;
+//   resize: vertical;
+//   background: rgba(255, 253, 247, 0.95);
+//   font-family: 'Playfair Display', serif;
+//   letter-spacing: 0.2px;
+//   transition: border 0.3s, box-shadow 0.3s;
+
+//   /* FIX for width issue */
+//   box-sizing: border-box;
+
+//   &:focus {
+//     outline: none;
+//     border-color: #e76f51;
+//     box-shadow: 0 0 0 4px rgba(231, 111, 81, 0.15);
+//   }
+// }
+
+
+ .envelope-header {
+    font-size: 1.2rem;
+    font-family: 'Pacifico', cursive;
+    color: #e76f51;
+    margin-bottom: 1rem;
+  }
+
+  .letter-paper {
+    background: repeating-linear-gradient(
+      white,
+      white 28px,
+      #f9dcc4 29px
+    );
+    border: 2px solid #f4a261;
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+
+    textarea {
+      width: 100%;
+      min-height: 220px;
+      border: none;
+      background: transparent;
+      font-size: 1rem;
+      line-height: 28px;
+      font-family: 'Playfair Display', serif;
+      resize: vertical;
+      box-sizing: border-box;
+
+      &:focus {
+        outline: none;
+      }
+    }
+  }
+
+  button {
+    margin-top: 1.8rem;
+    background: linear-gradient(135deg, #f4a261, #e76f51);
+    border: none;
+    padding: 0.9rem 2rem;
+    border-radius: 50px;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(231, 111, 81, 0.35);
+    transition: all 0.3s ease;
+    z-index: 1;
+    position: relative;
+
+    &:hover {
+      transform: translateY(-3px);
+      background: linear-gradient(135deg, #e76f51, #d65f43);
+    }
+
+    &:active {
+      transform: translateY(0px);
+      box-shadow: 0 3px 10px rgba(231, 111, 81, 0.25);
+    }
+  }
+
+  .note {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+    position: relative;
+    z-index: 1;
+  }
+}

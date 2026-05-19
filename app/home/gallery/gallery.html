@@ -1,0 +1,38 @@
+
+  <section id="gallery" class="gallery-section">
+    <h2>Stories in Frames</h2>
+  
+    <div class="filter-buttons">
+      <button (click)="setCategory('All')" [class.active]="selectedCategory === 'All'">All</button>
+       <button (click)="setCategory('Traveler')" [class.active]="selectedCategory === 'Traveler'">Traveler</button>
+      <button (click)="setCategory('Developer')" [class.active]="selectedCategory === 'Developer'">Developer</button>
+            <button (click)="setCategory('Illustrator')" [class.active]="selectedCategory === 'Illustrator'">Illustrator</button>
+                        <button (click)="setCategory('Writer')" [class.active]="selectedCategory === 'Writer'">Writer</button>
+                          <button (click)="setCategory('Singer')" [class.active]="selectedCategory === 'Singer'">Singer</button>
+
+
+   
+    </div>
+  
+    <div class="gallery-grid">
+      <div
+        class="gallery-item"
+        *ngFor="let item of filteredItems"
+        (click)="navigateToDetail(item.id)"
+      >
+
+         <img [src]="item.imageUrls[0]" [alt]="item.title" />
+        <h4>{{ item.title }}</h4>
+        <p class="gallery-description">{{ item.description }}</p> 
+      </div>
+    </div>
+  </section>
+  
+  <div class="modal-backdrop" *ngIf="selectedImage" (click)="closeModal()">
+    <div class="modal-content" (click)="$event.stopPropagation()">
+      <img [src]="selectedImage" alt="Enlarged image" />
+      <button class="close-btn" (click)="closeModal()">×</button>
+    </div>
+    
+  </div>
+  

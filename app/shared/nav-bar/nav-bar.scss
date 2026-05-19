@@ -1,0 +1,133 @@
+// nav {
+//   background-color: #fff; /* White background */
+//   border-bottom: 1px solid #eee;
+//   padding: 0.75rem 1.5rem;
+//   display: flex;
+//   align-items: center;
+//   justify-content: space-between;
+//   position: sticky;
+//   top: 0;
+//   z-index: 1000;
+
+//   .logo {
+//     font-size: 1.4rem;
+//     font-weight: bold;
+//     color: #222;
+//     text-decoration: none;
+
+//     &:hover {
+//       color: #ff4b2b; /* Accent color */
+//     }
+//   }
+
+//   .menu {
+//     display: flex;
+//     gap: 1.5rem;
+
+//     a {
+//       text-decoration: none;
+//       color: #444;
+//       font-weight: 500;
+//       transition: color 0.3s ease;
+
+//       &.active {
+//         color: #ff4b2b; /* Active menu link */
+//         border-bottom: 2px solid #ff4b2b;
+//         padding-bottom: 2px;
+//       }
+
+//       &:hover {
+//         color: #ff4b2b;
+//       }
+//     }
+//   }
+
+//   /* Mobile menu icon */
+//   .menu-toggle {
+//     display: none;
+//     font-size: 1.8rem;
+//     background: none;
+//     border: none;
+//     cursor: pointer;
+//   }
+// }
+
+// /* Mobile styles */
+// @media (max-width: 768px) {
+//   nav {
+//     flex-wrap: wrap;
+
+//     .menu {
+//       display: none;
+//       flex-direction: column;
+//       width: 100%;
+//       background-color: #fff;
+//       padding: 1rem 0;
+
+//       &.open {
+//         display: flex;
+//       }
+
+//       a {
+//         padding: 0.75rem 1.5rem;
+//         border-bottom: 1px solid #f1f1f1;
+//       }
+//     }
+
+//     .menu-toggle {
+//       display: block;
+//     }
+//   }
+// }
+
+
+
+/* Navbar container */
+.menu {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Menu links */
+.menu a {
+  text-decoration: none;
+  font-size: 0.95rem;
+  text-transform: lowercase;
+  color: #6a7b85; /* soft grey-blue */
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+/* Active link styling */
+.menu a.active {
+  font-weight: 600;
+  color: #4a5e6b; /* darker for emphasis */
+}
+
+/* Hover effect */
+.menu a:hover {
+  color: #4a90a4;
+}
+
+/* Logo style (if in same bar) */
+.logo {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.8rem;
+  color: #6a9cb2;
+  text-decoration: none;
+}
+
+/* Optional: Center everything in navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+//   padding: 15px 40px;
+  padding: 0 100px; /* equal space left and right */
+  background-color: transparent;
+  margin-bottom: 20px;
+}
+

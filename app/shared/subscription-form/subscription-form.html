@@ -1,0 +1,65 @@
+<!-- 
+<section class="subscription-form">
+  <div class="envelope-header">
+    💌 Dear {{ userName || 'Friend' }},
+  </div>
+
+  <h2>Write me a letter</h2>
+  <p>
+  Thanks for sending me a letter.  
+    You can continue writing your message below ✨
+  </p>
+
+
+  <div class="letter-paper">
+    <textarea placeholder="Start your letter here..."></textarea>
+  </div>
+
+  <button>📮 Send Letter</button>
+
+ 
+  <div class="note">
+    🕊️ Your words will be cherished forever.
+  </div>
+</section> -->
+
+
+
+
+
+
+
+
+<section class="subscription-form">
+  <div class="envelope-header">
+    💌 Dear {{ userName || 'Friend' }},
+  </div>
+
+  <h2>Write me a letter</h2>
+  <p>
+  Thanks for sending me a letter.  
+    You can continue writing your message below ✨
+  </p>
+
+
+  <div class="letter-paper">
+    <!-- <textarea placeholder="Start your letter here..."></textarea> -->
+      <textarea 
+      placeholder="Start your letter here..."
+      [(ngModel)]="userMessage"
+      name="message">
+    </textarea>
+  </div>
+
+  <!-- <button>📮 Send Letter</button> -->
+
+   <button (click)="sendLetter()">📮 Send Letter</button>
+  <div class="note">
+    🕊️ Your words will be cherished forever.
+  </div>
+</section>
+
+
+
+
+

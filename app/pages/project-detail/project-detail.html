@@ -1,0 +1,84 @@
+
+
+
+  <!-- <div *ngIf="projectItem; else noProject" class="project-detail-container">
+    <div class="image-section">
+
+       <img *ngFor="let img of projectItem.imageUrls" [src]="img" [alt]="projectItem.title" />
+    </div>
+  
+    <div class="info-section">
+      <h2>{{ projectItem.title }}</h2>
+      <p class="description" *ngIf="projectItem.description">
+        {{ projectItem.description }}
+      </p>
+      <p class="category" *ngIf="projectItem.category">
+        <strong>Category:</strong> {{ projectItem.category }}
+      </p>
+      <p class="thoughts" *ngIf="projectItem.thoughts">
+        <strong>Thoughts:</strong> {{ projectItem.thoughts }}
+      </p>
+      <p class="memory" *ngIf="projectItem.memory">
+        <strong>Memory:</strong> {{ projectItem.memory }}
+      </p>
+ <video
+    *ngIf="projectItem.videoUrl"
+    [src]="projectItem.videoUrl"
+    controls
+    class="project-video"
+  ></video>
+     
+    </div>
+  </div>
+  
+  <ng-template #noProject>
+    <p>Project not found.</p>
+  </ng-template>
+   -->
+
+
+
+
+
+
+   <div *ngIf="projectItem; else noProject" class="project-detail-container">
+
+  <div class="info-section">
+    <h2>{{ projectItem.title }}</h2>
+     <p class="category" *ngIf="projectItem.category">
+      <strong></strong> {{ projectItem.category }}
+    </p>
+
+    <p class="description" *ngIf="projectItem.description">
+      {{ projectItem.description }}
+    </p>
+
+   
+
+    <p class="thoughts" *ngIf="projectItem.thoughts">
+      <strong></strong> {{ projectItem.thoughts }}
+    </p>
+
+    <p class="memory" *ngIf="projectItem.memory">
+      <strong></strong> {{ projectItem.memory }}
+    </p>
+  </div>
+
+  <div class="image-section">
+    <div class="images-grid">
+      <img *ngFor="let img of projectItem.imageUrls" [src]="img" [alt]="projectItem.title" />
+    </div>
+
+    <video
+      *ngIf="projectItem.videoUrl"
+      [src]="projectItem.videoUrl"
+      controls
+      class="project-video"
+    ></video>
+  </div>
+
+</div>
+
+<ng-template #noProject>
+  <p>Project not found.</p>
+</ng-template>

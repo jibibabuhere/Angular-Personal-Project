@@ -1,0 +1,132 @@
+// .project-detail-container {
+//     display: flex;
+//     gap: 40px;
+//     padding: 20px;
+   
+//     justify-content: center;
+   
+//       min-height: 100vh; 
+//   box-sizing: border-box;
+    
+  
+//     .image-section {
+//       flex: 1;
+
+     
+//       img {
+//         width: 100%;
+//         height: auto;
+//         border-radius: 8px;
+//         box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+//         object-fit: cover;
+//         margin-left: 20px;
+
+//       }
+//     }
+  
+//     .info-section {
+//       flex: 1;
+//       display: flex;
+//       flex-direction: column;
+//         text-align: center;
+  
+//       h2 {
+//         font-size: 2rem;
+//         margin-bottom: 1rem;
+//         color: #0b3d91; 
+        
+//       }
+  
+//       p {
+//         margin-bottom: 1rem;
+//         font-size: 1.1rem;
+//         line-height: 1.4;
+//         color: #333;
+  
+//         strong {
+//           color: #555;
+//         }
+//       }
+//     }
+//   }
+  
+.project-detail-container {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  justify-content: flex-start;
+  padding: 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+
+  .info-section {
+    text-align: center;
+
+    h2 {
+      font-size: 2.5rem;
+      color: #0b3d91; 
+      margin-bottom: 20px; // space below title
+    }
+
+    .description {
+      font-size: 1.2rem;
+      margin-bottom: 40px; // space below description
+      color: #130c0c;
+       font-family: 'Georgia', serif; // change this to your desired font
+  font-style: italic;     
+    }
+
+    .category {
+      font-size: 1.2rem;
+      margin-bottom: 50px; // space below category
+      color: #b7aeae;
+    }
+
+    .thoughts {
+      // font-size: 1.2rem;
+        font-size: 0.95rem;  
+    
+     font-family: 'Poppins', sans-serif;   
+      color: #333;
+        font-weight: 400;                  // normal weight
+  line-height: 1.5;  
+    }
+
+    .memory {
+       font-size: 0.95rem;  
+    
+     font-family: 'Poppins', sans-serif;   
+      color: #333;
+        font-weight: 400;                  // normal weight
+  line-height: 1.5; 
+      margin-bottom: 30px; // space below memory
+     
+    }
+  }
+
+  .image-section {
+    width: 100%;
+    max-width: 800px;
+
+    .images-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr); 
+      gap: 15px; 
+      margin-bottom: 20px; 
+
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        object-fit: cover;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      }
+    }
+
+    .project-video {
+      width: 100%;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+  }
+}
